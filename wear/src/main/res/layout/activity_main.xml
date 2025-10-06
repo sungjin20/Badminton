@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <Button
+        android:id="@+id/startButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="측정 시작" />
+
+    <LinearLayout
+        android:id="@+id/measuringButtonsLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:visibility="gone">
+
+        <Button
+            android:id="@+id/pauseButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="일시정지" />
+
+        <Button
+            android:id="@+id/resumeButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="다시시작"
+            android:visibility="gone"/>
+
+        <Button
+            android:id="@+id/stopButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="측정 끝" />
+    </LinearLayout>
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="Accelerometer (X, Y, Z)"
+        android:textSize="12sp" />
+    <TextView
+        android:id="@+id/accel_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="0.0, 0.0, 0.0" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:text="Gyroscope (X, Y, Z)"
+        android:textSize="12sp" />
+    <TextView
+        android:id="@+id/gyro_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="0.0, 0.0, 0.0" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:text="Game Rotation Vector (X, Y, Z)"
+        android:textSize="12sp" />
+    <TextView
+        android:id="@+id/rot_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="0.0, 0.0, 0.0" />
+
+</LinearLayout>
+
